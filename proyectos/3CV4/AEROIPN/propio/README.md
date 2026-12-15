@@ -26,9 +26,9 @@
 
 | Screenshot | What it verifies |
 | --- | --- |
-| [ER diagram](docs/img/parcial-1/01-er.png) | Entities, relationships, and cardinalities in the domain |
-| [EER diagram](docs/img/parcial-1/02-eer.png) | Extended model elements and constraints |
-| [Relational model](docs/img/parcial-1/03-relacional.png) | Tables, keys, and correspondence with the EER model |
+| [ER diagram](docs/img/parcial-1/01-er.jpeg) | Entities, relationships, and cardinalities in the domain |
+| [EER diagram](docs/img/parcial-1/02-eer.jpeg) | Extended model elements and constraints |
+| [Relational model](docs/img/parcial-1/03-relacional.jpeg) | Tables, keys, and correspondence with the EER model |
 | [Public landing page](docs/img/parcial-1/04-landing-publica.png) | Published introductory page |
 
 ## Partial 2
